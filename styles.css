@@ -206,6 +206,10 @@ svg{display:block}
 .badge{position:absolute;top:14px;left:14px;z-index:2;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--ink);color:var(--paper)}
 .badge--wood{background:var(--wood);color:var(--ink)}
 .badge--soft{background:var(--paper-2);color:var(--gray-d)}
+.badge--out{background:var(--paper-2);color:var(--gray-d);border:1px solid var(--line-l)}
+/* Agotado (se marca en admin.html): se ve, pero no se puede agregar */
+.card.is-soldout .card__stage{filter:grayscale(1);opacity:.55}
+.card.is-soldout .price{color:var(--gray)}
 .card__body{flex:1;display:flex;flex-direction:column;gap:6px;padding:18px 20px 20px;border-top:1px solid var(--line-l)}
 .card__row{margin-top:auto !important;padding-top:8px}
 .card__cat{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray)}
